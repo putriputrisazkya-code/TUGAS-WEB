@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cara Kerja Internet</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header { background: #1e90ff; padding: 20px; color: white; text-align: center; }
+    nav { background: #f4f4f4; padding: 10px; }
+    nav a { margin-right: 15px; text-decoration: none; color: #333; }
+    section { padding: 20px; border-bottom: 1px solid #ddd; }
+    img { max-width: 100%; margin-top: 10px; }
+    footer { background: #333; color: white; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cara Kerja Internet</h1>
+  </header>
+
+  <nav>
+    <a href="#umum">Cara Kerja Internet (Umum)</a>
+    <a href="#http">HTTP & HTTPS</a>
+    <a href="#domain">Nama Domain</a>
+    <a href="#hosting">Hosting</a>
+    <a href="#dns">DNS</a>
+    <a href="#browser">Browser</a>
+  </nav>
+
+  <section id="umum">
+    <h2>Cara Kerja Internet Secara Umum</h2>
+    <p>Internet adalah jaringan global yang menghubungkan jutaan perangkat di seluruh dunia. Perangkat-perangkat ini saling bertukar data menggunakan protokol standar. Ketika pengguna mengakses sebuah situs, perangkat akan mengirimkan permintaan melalui jaringan ISP (Internet Service Provider), melewati router, server, hingga mencapai server tujuan.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Internet_map_1024.jpg" alt="Diagram Internet" />
+    <h3>Referensi</h3>
+    <ul>
+      <li>RFC 1122 - Requirements for Internet Hosts</li>
+      <li>Internet Society — Understanding the Internet</li>
+    </ul>
+  </section>
+
+  <section id="http">
+    <h2>Definisi dan Cara Kerja HTTP dan HTTPS</h2>
+    <p><strong>HTTP (Hypertext Transfer Protocol)</strong> adalah protokol yang digunakan browser untuk meminta dan menerima informasi dari server. HTTP bekerja melalui request dan response. HTTPS adalah versi aman dari HTTP dengan tambahan enkripsi SSL/TLS.</p>
+    <p>Dalam HTTPS, data yang dikirim akan dienkripsi sehingga tidak mudah disadap.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/HTTP_icon.png/600px-HTTP_icon.png" alt="HTTP Diagram" />
+    <h3>Referensi</h3>
+    <ul>
+      <li>MDN Web Docs — HTTP Overview</li>
+      <li>RFC 2818 — HTTP Over TLS</li>
+    </ul>
+  </section>
+
+  <section id="domain">
+    <h2>Definisi dan Cara Kerja Nama Domain</h2>
+    <p>Nama domain adalah alamat yang digunakan untuk mengidentifikasi situs web, misalnya google.com. Domain memudahkan pengguna dibanding menggunakan alamat IP.</p>
+    <p>Ketika pengguna mengetik domain, browser akan menghubungi DNS untuk menemukan IP server tujuan.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/DNS_konzept.png/640px-DNS_konzept.png" alt="Diagram Domain" />
+    <h3>Referensi</h3>
+    <ul>
+      <li>ICANN — What is a Domain Name?</li>
+      <li>Cloudflare Learning — How Domain Names Work</li>
+    </ul>
+  </section>
+
+  <section id="hosting">
+    <h2>Definisi dan Cara Kerja Hosting</h2>
+    <p>Hosting adalah layanan penyimpanan file website di server agar bisa diakses melalui internet. Server hosting harus selalu aktif agar situs dapat diakses kapan saja.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Server_room.jpg" alt="Hosting Server" />
+    <h3>Referensi</h3>
+    <ul>
+      <li>Hostinger Tutorials — What is Web Hosting?</li>
+      <li>Bluehost — How Web Hosting Works</li>
+    </ul>
+  </section>
+
+  <section id="dns">
+    <h2>Definisi dan Cara Kerja DNS</h2>
+    <p><strong>DNS (Domain Name System)</strong> adalah sistem yang menerjemahkan nama domain menjadi alamat IP. DNS bekerja seperti buku telepon digital.</p>
+    <p>Prosesnya mencakup resolver, root server, TLD server, dan authoritative nameserver.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/DNS_diagram-en.svg/640px-DNS_diagram-en.svg.png" alt="DNS Diagram" />
+    <h3>Referensi</h3>
+    <ul>
+      <li>Cloudflare — What is DNS?</li>
+      <li>RFC 1035 — Domain Names</li>
+    </ul>
+  </section>
+
+  <section id="browser">
+    <h2>Definisi dan Cara Kerja Browser</h2>
+    <p>Browser adalah perangkat lunak yang digunakan untuk mengakses dan menampilkan halaman web. Browser bekerja dengan mengirimkan request ke server, menerima response, memproses HTML/CSS/JavaScript, dan merender tampilan ke layar.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Browser_Wars_Logo.png" alt="Web Browser" />
+    <h3>Referensi</h3>
+    <ul>
+      <li>MDN — How Browsers Work</li>
+      <li>Google Developers — Inside the Rendering Engine</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cara Kerja Internet</p>
+  </footer>
+
+</body>
+</html>
